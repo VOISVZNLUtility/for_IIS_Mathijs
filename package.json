@@ -1,0 +1,13 @@
+{
+  "name": "iban-passport-api",
+  "version": "1.0.0",
+  "description": "API to generate IBAN and Passport numbers",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^7.0.0"
+  }
+}
